@@ -9,3 +9,9 @@ Export PNG or TIFF with journal-size presets or custom dimensions and DPI using 
 
 A limited preview is available. Check the current plans before generating or downloading new artwork.
 Matching a journal’s dimensions does not establish permission to use AI images or guarantee acceptance.
+
+## Try batch generation
+
+With paid access, open the [Abfig maker](https://abfig.com/abstract-maker) and switch to batch mode. Copy both abstracts from the [batch example](samples/batch-abstracts.txt) into the paste field. Keep the line with `---` between them. The two abstracts are fictional and use made-up results.
+
+[Read why we added batch generation](https://abfig.com/blog/how-we-built-batch-graphical-abstracts).
