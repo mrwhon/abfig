@@ -7,6 +7,8 @@ Export PNG or TIFF with journal-size presets or custom dimensions and DPI using 
 
 [Open Abfig](https://abfig.com/) · [Check journal requirements](https://abfig.com/journals)
 
+Abfig is built and maintained by [mrwhon](https://github.com/mrwhon). See [About Abfig](https://abfig.com/about#maintainers) for the project’s origin and contact information.
+
 A limited preview is available. Check the current plans before generating or downloading new artwork.
 Matching a journal’s dimensions does not establish permission to use AI images or guarantee acceptance.
 
